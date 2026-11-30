@@ -11,7 +11,7 @@
     "package": "npm run build && powershell -NoProfile -Command \"Compress-Archive -Path dist/* -DestinationPath Favorite-Manager.zip -Force\""
   },
   "dependencies": {
-    "@tanstack/react-virtual": "^3.14.13",
+    "@tanstack/react-virtual": "^3.14.28",
     "clsx": "^2.1.1",
     "lucide-react": "^0.460.0",
     "paho-mqtt": "^1.1.0",
